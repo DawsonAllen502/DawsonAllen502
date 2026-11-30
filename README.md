@@ -40,11 +40,11 @@
 | Perform a Clean Installation of Windows 10 | Install Windows 10 on a new computer. | ✅ Complete | — |
 | Perform Network Troubleshooting | Troubleshoot various network communication issues. | ✅ Complete | — |
 | Perform Network Analysis | Evaluate network speeds and discover information about systems within a network. | ✅ Complete | — |
-| Configure Remote Desktop Access | — | ✅ Complete | — |
-| Gain Remote Access to a Windows System | — | ✅ Complete | — |
-| Introduction to the AWS Cloud | — | ✅ Complete | — |
-| AI in the IT Industry: Automating and Optimizing IT Operations | — | ✅ Complete | — |
-| Create a Basic Script in Windows PowerShell | — | ✅ Complete | — |
+| Configure Remote Desktop Access | Configured remote desktop access for authorized users. | ✅ Complete | — |
+| Gain Remote Access to a Windows System | Gained remote access to a Windows system. | ✅ Complete | — |
+| Introduction to the AWS Cloud | Learned about AWS Cloud | ✅ Complete | — |
+| AI in the IT Industry: Automating and Optimizing IT Operations | Automating and optimizing operations using AI. | ✅ Complete | — |
+| Create a Basic Script in Windows PowerShell | Generate reports by using Windows PowerShell. | ✅ Complete | — |
 
 </details>
 
